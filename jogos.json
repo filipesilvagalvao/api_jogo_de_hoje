@@ -1,31 +1,216 @@
 [
   {
-    "id": "verona-x-cremonese",
+    "id": "santa_clara-x-vitoria_guimaraes",
+    "campeonato": "Campeonato Português",
+    "hora": "17:30",
+    "time_casa": {
+      "nome": "Santa Clara",
+      "img": "https://static.futbolenlatv.com/img/32/20180714103922-santa-clara.webp"
+    },
+    "time_visitante": {
+      "nome": "Vitoria Guimaraes",
+      "img": "https://static.futbolenlatv.com/img/32/20121220121226_vitria-guimarães.webp"
+    },
+    "canais": [
+      "Disney+ Premium"
+    ]
+  },
+  {
+    "id": "rayo_vallecano-x-malaga",
+    "campeonato": "Campeonato Espanhol",
+    "hora": "10:00",
+    "time_casa": {
+      "nome": "Rayo Vallecano",
+      "img": "https://static.futbolenlatv.com/img/32/20121226112150_rayo-vallecano_(1).webp"
+    },
+    "time_visitante": {
+      "nome": "Malaga",
+      "img": "https://static.futbolenlatv.com/img/32/20130729013601-malaga.webp"
+    },
+    "canais": [
+      "CazéTV YouTube",
+      "CazeTV"
+    ]
+  },
+  {
+    "id": "celta_vigo-x-atl_madrid",
+    "campeonato": "Campeonato Espanhol",
+    "hora": "12:15",
+    "time_casa": {
+      "nome": "Celta Vigo",
+      "img": "https://static.futbolenlatv.com/img/32/20121218091134_celta.webp"
+    },
+    "time_visitante": {
+      "nome": "Atl. Madrid",
+      "img": "https://static.futbolenlatv.com/img/32/20240712123854-at-madrid.webp"
+    },
+    "canais": [
+      "CazéTV YouTube",
+      "CazeTV"
+    ]
+  },
+  {
+    "id": "getafe-x-levante",
+    "campeonato": "Campeonato Espanhol",
+    "hora": "14:30",
+    "time_casa": {
+      "nome": "Getafe",
+      "img": "https://static.futbolenlatv.com/img/32/20190410094027-getafe.webp"
+    },
+    "time_visitante": {
+      "nome": "Levante",
+      "img": "https://static.futbolenlatv.com/img/32/20121218092930_levante.webp"
+    },
+    "canais": [
+      "CazéTV YouTube",
+      "CazeTV"
+    ]
+  },
+  {
+    "id": "alaves-x-elche",
+    "campeonato": "Campeonato Espanhol",
+    "hora": "14:30",
+    "time_casa": {
+      "nome": "Alaves",
+      "img": "https://static.futbolenlatv.com/img/32/20210127191233-alaves-esports.webp"
+    },
+    "time_visitante": {
+      "nome": "Elche",
+      "img": "https://static.futbolenlatv.com/img/32/20190417031718-elche-cf.webp"
+    },
+    "canais": [
+      "CazéTV YouTube",
+      "CazeTV"
+    ]
+  },
+  {
+    "id": "dep_la_coruna-x-real_madrid",
+    "campeonato": "Campeonato Espanhol",
+    "hora": "17:00",
+    "time_casa": {
+      "nome": "Dep. La Coruna",
+      "img": "https://static.futbolenlatv.com/img/32/20121218091015_deportivo.webp"
+    },
+    "time_visitante": {
+      "nome": "Real Madrid",
+      "img": "https://static.futbolenlatv.com/img/32/20160725122745-real-madrid.webp"
+    },
+    "canais": [
+      "CazéTV YouTube",
+      "CazeTV"
+    ]
+  },
+  {
+    "id": "sunderland-x-crystal_palace",
+    "campeonato": "Premier League",
+    "hora": "11:00",
+    "time_casa": {
+      "nome": "Sunderland",
+      "img": "https://static.futbolenlatv.com/img/32/20121218101008_sunderland.webp"
+    },
+    "time_visitante": {
+      "nome": "Crystal Palace",
+      "img": "https://static.futbolenlatv.com/img/32/20200619100938-crystal-palace.webp"
+    },
+    "canais": [
+      "Disney+ Premium",
+      "ESPN Brasil YouTube"
+    ]
+  },
+  {
+    "id": "brighton-x-ipswich",
+    "campeonato": "Premier League",
+    "hora": "11:00",
+    "time_casa": {
+      "nome": "Brighton",
+      "img": "https://static.futbolenlatv.com/img/32/20130126124919_brighton.webp"
+    },
+    "time_visitante": {
+      "nome": "Ipswich",
+      "img": "https://static.futbolenlatv.com/img/32/20130824095319-ipswich-town.webp"
+    },
+    "canais": [
+      "Disney+ Premium",
+      "ESPN"
+    ]
+  },
+  {
+    "id": "nottingham-x-everton",
+    "campeonato": "Premier League",
+    "hora": "11:00",
+    "time_casa": {
+      "nome": "Nottingham",
+      "img": "https://static.futbolenlatv.com/img/32/20130410124910_nottingham-forest.webp"
+    },
+    "time_visitante": {
+      "nome": "Everton",
+      "img": "https://static.futbolenlatv.com/img/32/20150304024926-everton.webp"
+    },
+    "canais": [
+      "Disney+ Premium",
+      "ESPN 4"
+    ]
+  },
+  {
+    "id": "arsenal-x-manchester_utd",
+    "campeonato": "Premier League",
+    "hora": "13:30",
+    "time_casa": {
+      "nome": "Arsenal",
+      "img": "https://static.futbolenlatv.com/img/32/20121218091224_arsenal.webp"
+    },
+    "time_visitante": {
+      "nome": "Manchester Utd",
+      "img": "https://static.futbolenlatv.com/img/32/20121218101319_manchester-united.webp"
+    },
+    "canais": [
+      "Disney+ Premium",
+      "ESPN"
+    ]
+  },
+  {
+    "id": "catanzaro-x-arezzo",
     "campeonato": "Série B Italiana",
-    "hora": "16:30",
+    "hora": "11:00",
     "time_casa": {
-      "nome": "Verona",
-      "img": "https://static.futbolenlatv.com/img/32/20200907114144-hellas-verona.webp"
+      "nome": "Catanzaro",
+      "img": "https://static.futbolenlatv.com/img/32/20191029064352-catanzaro.webp"
     },
     "time_visitante": {
-      "nome": "Cremonese",
-      "img": "https://static.futbolenlatv.com/img/32/20191027061151-us-cremonese.webp"
+      "nome": "Arezzo",
+      "img": "https://static.futbolenlatv.com/img/32/20191029064632-arezzo.webp"
     },
     "canais": [
       "OneFootball PPV"
     ]
   },
   {
-    "id": "nurnberg-x-vfl_osnabruck",
-    "campeonato": "2. Bundesliga",
-    "hora": "14:30",
+    "id": "palermo_ssd-x-entella",
+    "campeonato": "Série B Italiana",
+    "hora": "13:15",
     "time_casa": {
-      "nome": "Nurnberg",
-      "img": "https://static.futbolenlatv.com/img/32/20121219112404_nuremberg.webp"
+      "nome": "Palermo SSD",
+      "img": "https://static.futbolenlatv.com/img/32/20191029063639-palermo-ssd.webp"
     },
     "time_visitante": {
-      "nome": "VfL Osnabruck",
-      "img": "https://static.futbolenlatv.com/img/32/20200515135204-vfl-osnabruck.webp"
+      "nome": "Entella",
+      "img": "https://static.futbolenlatv.com/img/32/20150220065530-virtus-entella.webp"
+    },
+    "canais": [
+      "OneFootball PPV"
+    ]
+  },
+  {
+    "id": "hannover-x-kaiserslautern",
+    "campeonato": "2. Bundesliga",
+    "hora": "09:30",
+    "time_casa": {
+      "nome": "Hannover",
+      "img": "https://static.futbolenlatv.com/img/32/20121218102001_hannover-96.webp"
+    },
+    "time_visitante": {
+      "nome": "Kaiserslautern",
+      "img": "https://static.futbolenlatv.com/img/32/20130126033947_kaiserslautern.webp"
     },
     "canais": [
       "OneFootball PPV",
@@ -33,16 +218,16 @@
     ]
   },
   {
-    "id": "cottbus-x-holstein_kiel",
+    "id": "heidenheim-x-braunschweig",
     "campeonato": "2. Bundesliga",
-    "hora": "14:30",
+    "hora": "09:30",
     "time_casa": {
-      "nome": "Cottbus",
-      "img": "https://static.futbolenlatv.com/img/32/20130404045206_energie-cottbus.webp"
+      "nome": "Heidenheim",
+      "img": "https://static.futbolenlatv.com/img/32/20240923181052-fc-heidenheim-1846.webp"
     },
     "time_visitante": {
-      "nome": "Holstein Kiel",
-      "img": "https://static.futbolenlatv.com/img/32/20240923181238-holstein-kiel.webp"
+      "nome": "Braunschweig",
+      "img": "https://static.futbolenlatv.com/img/32/20130126052529_braunschweig.webp"
     },
     "canais": [
       "OneFootball PPV",
@@ -50,202 +235,554 @@
     ]
   },
   {
-    "id": "viktoria_koln-x-mannheim",
+    "id": "darmstadt-x-greuther_furth",
+    "campeonato": "2. Bundesliga",
+    "hora": "09:30",
+    "time_casa": {
+      "nome": "Darmstadt",
+      "img": "https://static.futbolenlatv.com/img/32/20140327100328-darmstadt-98.webp"
+    },
+    "time_visitante": {
+      "nome": "Greuther Furth",
+      "img": "https://static.futbolenlatv.com/img/32/20180412043510-greuther-furth.webp"
+    },
+    "canais": [
+      "OneFootball PPV",
+      "OneFootball"
+    ]
+  },
+  {
+    "id": "verl-x-tsv_havelse",
     "campeonato": "3. Liga",
-    "hora": "15:00",
+    "hora": "12:30",
     "time_casa": {
-      "nome": "Viktoria Koln",
-      "img": "https://static.futbolenlatv.com/img/32/20130911093537-viktoria-koln.webp"
+      "nome": "Verl",
+      "img": "https://static.futbolenlatv.com/img/32/20160721070920-sc-verl.webp"
     },
     "time_visitante": {
-      "nome": "Mannheim",
-      "img": "https://static.futbolenlatv.com/img/32/20130726093321-sv-waldhof.webp"
+      "nome": "TSV Havelse",
+      "img": "https://static.futbolenlatv.com/img/32/20170821060224-tsv-havelse.webp"
     },
     "canais": [
       "OneFootball PPV"
     ]
   },
   {
-    "id": "sydney_fc-x-perth_glory",
-    "campeonato": "A-League",
-    "hora": "05:40",
+    "id": "dusseldorf-x-rw_essen",
+    "campeonato": "3. Liga",
+    "hora": "15:30",
     "time_casa": {
-      "nome": "Sydney FC",
-      "img": "https://static.futbolenlatv.com/img/32/20171008093928-sydney.webp"
+      "nome": "Dusseldorf",
+      "img": "https://static.futbolenlatv.com/img/32/20121218101849_fortuna-düsseldorf.webp"
     },
     "time_visitante": {
-      "nome": "Perth Glory",
-      "img": "https://static.futbolenlatv.com/img/32/20140705101816-perth-glory.webp"
+      "nome": "RW Essen",
+      "img": "https://static.futbolenlatv.com/img/32/20130701093546-rot-weiss-essen.webp"
+    },
+    "canais": [
+      "OneFootball PPV"
+    ]
+  },
+  {
+    "id": "adelaide_united-x-newcastle_jets",
+    "campeonato": "A-League",
+    "hora": "03:00",
+    "time_casa": {
+      "nome": "Adelaide United",
+      "img": "https://static.futbolenlatv.com/img/32/20140706051737-adelaide-utd.webp"
+    },
+    "time_visitante": {
+      "nome": "Newcastle Jets",
+      "img": "https://static.futbolenlatv.com/img/32/20151222015422-newcastle-jets.webp"
     },
     "canais": [
       "A-Leagues YouTube"
     ]
   },
   {
-    "id": "bayern_munich-x-werder_bremen",
-    "campeonato": "Bundesliga",
-    "hora": "16:30",
+    "id": "sydney_fc_women-x-central_coast_mariners_women",
+    "campeonato": "A-League Women",
+    "hora": "03:00",
     "time_casa": {
-      "nome": "Bayern Munich",
-      "img": "https://static.futbolenlatv.com/img/32/20121218101641_bayern-munich.webp"
+      "nome": "Sydney FC Women",
+      "img": "https://static.futbolenlatv.com/img/32/20171008093928-sydney.webp"
     },
     "time_visitante": {
-      "nome": "Werder Bremen",
-      "img": "https://static.futbolenlatv.com/img/32/20121218102210_werder-bremen.webp"
+      "nome": "Central Coast Mariners Women",
+      "img": "https://static.futbolenlatv.com/img/32/20140410105101-central-coast-mariners.webp"
+    },
+    "canais": [
+      "A-Leagues YouTube"
+    ]
+  },
+  {
+    "id": "freiburg-x-stuttgart",
+    "campeonato": "Bundesliga",
+    "hora": "11:30",
+    "time_casa": {
+      "nome": "Freiburg",
+      "img": "https://static.futbolenlatv.com/img/32/20121218101924_friburgo.webp"
+    },
+    "time_visitante": {
+      "nome": "Stuttgart",
+      "img": "https://static.futbolenlatv.com/img/32/20220520171113-stuttgart.webp"
     },
     "canais": [
       "OneFootball PPV",
       "OneFootball",
-      "CazeTV",
-      "Xsports",
-      "Canal GOAT",
-      "SporTV"
+      "Jovem Pan Esportes",
+      "SportyNet YouTube",
+      "SportyNet"
     ]
   },
   {
-    "id": "frosinone-x-lazio",
-    "campeonato": "Campeonato italiano",
-    "hora": "14:30",
+    "id": "union_berlin-x-hoffenheim",
+    "campeonato": "Bundesliga",
+    "hora": "13:30",
     "time_casa": {
-      "nome": "Frosinone",
-      "img": "https://static.futbolenlatv.com/img/32/20131126051712-frosinone.webp"
+      "nome": "Union Berlin",
+      "img": "https://static.futbolenlatv.com/img/32/20130126035044_union_berlin.webp"
     },
     "time_visitante": {
-      "nome": "Lazio",
-      "img": "https://static.futbolenlatv.com/img/32/20121219035121_lazio.webp"
+      "nome": "Hoffenheim",
+      "img": "https://static.futbolenlatv.com/img/32/20121218101547_1899-hoffenheim.webp"
+    },
+    "canais": [
+      "OneFootball PPV",
+      "OneFootball",
+      "Canal GOAT"
+    ]
+  },
+  {
+    "id": "schalke-x-b_monchengladbach",
+    "campeonato": "Bundesliga",
+    "hora": "15:30",
+    "time_casa": {
+      "nome": "Schalke",
+      "img": "https://static.futbolenlatv.com/img/32/20121218102045_schalke-04.webp"
+    },
+    "time_visitante": {
+      "nome": "B. Monchengladbach",
+      "img": "https://static.futbolenlatv.com/img/32/20121218101735_borussia-mönchengladbach.webp"
+    },
+    "canais": [
+      "OneFootball PPV",
+      "OneFootball",
+      "CazeTV"
+    ]
+  },
+  {
+    "id": "feyenoord-x-twente",
+    "campeonato": "Campeonato Holandês",
+    "hora": "10:30",
+    "time_casa": {
+      "nome": "Feyenoord",
+      "img": "https://static.futbolenlatv.com/img/32/20121219035748_feyenoord.webp"
+    },
+    "time_visitante": {
+      "nome": "Twente",
+      "img": "https://static.futbolenlatv.com/img/32/20121219035457_twente.webp"
+    },
+    "canais": [
+      "Disney+ Premium"
+    ]
+  },
+  {
+    "id": "g_a_eagles-x-ajax",
+    "campeonato": "Campeonato Holandês",
+    "hora": "12:45",
+    "time_casa": {
+      "nome": "G.A. Eagles",
+      "img": "https://static.futbolenlatv.com/img/32/20130622070310-go-ahead-eagles.webp"
+    },
+    "time_visitante": {
+      "nome": "Ajax",
+      "img": "https://static.futbolenlatv.com/img/32/20121219035603_ajax.webp"
     },
     "canais": [
       "Disney+ Premium",
-      "ESPN"
+      "ESPN 3"
     ]
   },
   {
-    "id": "lecce-x-inter",
-    "campeonato": "Campeonato italiano",
-    "hora": "16:45",
+    "id": "psv-x-zwolle",
+    "campeonato": "Campeonato Holandês",
+    "hora": "16:00",
     "time_casa": {
-      "nome": "Lecce",
-      "img": "https://static.futbolenlatv.com/img/32/20160727113448-us-lecce.webp"
+      "nome": "PSV",
+      "img": "https://static.futbolenlatv.com/img/32/20121219035535_psv-eindhoven.webp"
     },
     "time_visitante": {
-      "nome": "Inter",
-      "img": "https://static.futbolenlatv.com/img/32/20210330172154-inter-milan.webp"
+      "nome": "Zwolle",
+      "img": "https://static.futbolenlatv.com/img/32/20121219040249_zwolle.webp"
     },
     "canais": [
       "Disney+ Premium",
-      "ESPN"
+      "ESPN 3"
     ]
   },
   {
-    "id": "kasimpasa-x-fenerbahce",
-    "campeonato": "Campeonato Turco",
+    "id": "fiorentina-x-bologna",
+    "campeonato": "Campeonato italiano",
+    "hora": "08:30",
+    "time_casa": {
+      "nome": "Fiorentina",
+      "img": "https://static.futbolenlatv.com/img/32/20220713172317-fiorentina.webp"
+    },
+    "time_visitante": {
+      "nome": "Bologna",
+      "img": "https://static.futbolenlatv.com/img/32/20121219035023_bologna.webp"
+    },
+    "canais": [
+      "Disney+ Premium",
+      "SportyNet YouTube",
+      "SportyNet"
+    ]
+  },
+  {
+    "id": "torino-x-cagliari",
+    "campeonato": "Campeonato italiano",
+    "hora": "11:00",
+    "time_casa": {
+      "nome": "Torino",
+      "img": "https://static.futbolenlatv.com/img/32/20121219035257_torino.webp"
+    },
+    "time_visitante": {
+      "nome": "Cagliari",
+      "img": "https://static.futbolenlatv.com/img/32/20170205100747-cagliari.webp"
+    },
+    "canais": [
+      "Disney+ Premium"
+    ]
+  },
+  {
+    "id": "venezia-x-monza",
+    "campeonato": "Campeonato italiano",
+    "hora": "11:00",
+    "time_casa": {
+      "nome": "Venezia",
+      "img": "https://static.futbolenlatv.com/img/32/20220907172129-venezia-fc.webp"
+    },
+    "time_visitante": {
+      "nome": "Monza",
+      "img": "https://static.futbolenlatv.com/img/32/20191029064703-monza.webp"
+    },
+    "canais": [
+      "Disney+ Premium"
+    ]
+  },
+  {
+    "id": "genoa-x-udinese",
+    "campeonato": "Campeonato italiano",
     "hora": "14:00",
     "time_casa": {
-      "nome": "Kasimpasa",
-      "img": "https://static.futbolenlatv.com/img/32/20150715061346-kasimpasa.webp"
+      "nome": "Genoa",
+      "img": "https://static.futbolenlatv.com/img/32/20121219034524_génova.webp"
     },
     "time_visitante": {
-      "nome": "Fenerbahce",
-      "img": "https://static.futbolenlatv.com/img/32/20121221105219_fenerbahçe.webp"
+      "nome": "Udinese",
+      "img": "https://static.futbolenlatv.com/img/32/20121219035331_udinese.webp"
     },
     "canais": [
       "Disney+ Premium",
-      "ESPN 4"
+      "ESPN Brasil YouTube"
     ]
   },
   {
-    "id": "west_brom-x-sheffield_utd",
-    "campeonato": "Championship",
-    "hora": "17:00",
-    "time_casa": {
-      "nome": "West Brom",
-      "img": "https://static.futbolenlatv.com/img/32/20121218101148_west-bromwich-albion.webp"
-    },
-    "time_visitante": {
-      "nome": "Sheffield Utd",
-      "img": "https://static.futbolenlatv.com/img/32/20130502114246_sheffield-united.webp"
-    },
-    "canais": [
-      "Disney+ Premium",
-      "ESPN 4"
-    ]
-  },
-  {
-    "id": "-x-",
-    "campeonato": "Liga dos Campeões Feminino",
-    "hora": "09:00",
-    "time_casa": {
-      "nome": "",
-      "img": ""
-    },
-    "time_visitante": {
-      "nome": "",
-      "img": ""
-    },
-    "canais": [
-      "UEFA TV"
-    ]
-  },
-  {
-    "id": "vancouver_whitecaps-x-new_england_revolution",
-    "campeonato": "MLS",
-    "hora": "23:00",
-    "time_casa": {
-      "nome": "Vancouver Whitecaps",
-      "img": "https://static.futbolenlatv.com/img/32/20130528113545-Vancouver.webp"
-    },
-    "time_visitante": {
-      "nome": "New England Revolution",
-      "img": "https://static.futbolenlatv.com/img/32/20220304095551-new-england.webp"
-    },
-    "canais": [
-      "Apple TV",
-      "TNT Sports YouTube"
-    ]
-  },
-  {
-    "id": "afc_fylde-x-southend",
-    "campeonato": "National League",
+    "id": "atalanta-x-napoli",
+    "campeonato": "Campeonato italiano",
     "hora": "16:45",
     "time_casa": {
-      "nome": "AFC Fylde",
-      "img": "https://static.futbolenlatv.com/img/32/20170717122400-afc-fylde.webp"
+      "nome": "Atalanta",
+      "img": "https://static.futbolenlatv.com/img/32/20121219034958_atalanta.webp"
     },
     "time_visitante": {
-      "nome": "Southend",
-      "img": "https://static.futbolenlatv.com/img/32/20140121010135-southend-united.webp"
+      "nome": "Napoli",
+      "img": "https://static.futbolenlatv.com/img/32/20240923180502-napoles.webp"
+    },
+    "canais": [
+      "Disney+ Premium",
+      "SportyNet YouTube",
+      "SportyNet"
+    ]
+  },
+  {
+    "id": "besiktas-x-rizespor",
+    "campeonato": "Campeonato Turco",
+    "hora": "13:00",
+    "time_casa": {
+      "nome": "Besiktas",
+      "img": "https://static.futbolenlatv.com/img/32/20130815104433-besiktas.webp"
+    },
+    "time_visitante": {
+      "nome": "Rizespor",
+      "img": "https://static.futbolenlatv.com/img/32/20140705094407-rizespor.webp"
+    },
+    "canais": [
+      "Disney+ Premium",
+      "ESPN 4"
+    ]
+  },
+  {
+    "id": "logrono_united_femenino-x-fc_barcelona_feminino",
+    "campeonato": "Copa da Rainha",
+    "hora": "16:00",
+    "time_casa": {
+      "nome": "Logroño United Femenino",
+      "img": "https://static.futbolenlatv.com/img/32/20251017163149-edf-logrono.webp"
+    },
+    "time_visitante": {
+      "nome": "FC Barcelona Feminino",
+      "img": "https://static.futbolenlatv.com/img/32/20150808023001-barcelona-b.webp"
+    },
+    "canais": [
+      "Disney+ Premium",
+      "ESPN"
+    ]
+  },
+  {
+    "id": "st_liege-x-anderlecht",
+    "campeonato": "Jupiler Pro League",
+    "hora": "09:30",
+    "time_casa": {
+      "nome": "St. Liege",
+      "img": "https://static.futbolenlatv.com/img/32/20121222105830_standard-liege.webp"
+    },
+    "time_visitante": {
+      "nome": "Anderlecht",
+      "img": "https://static.futbolenlatv.com/img/32/20121219090701_anderlecht.webp"
     },
     "canais": [
       "DAZN (Ver ao vivo)"
     ]
   },
   {
-    "id": "al_taawoun_fc-x-al_faisaly_fc",
-    "campeonato": "Saudi Pro League",
+    "id": "royale_union_sg-x-club_brugge_kv",
+    "campeonato": "Jupiler Pro League",
     "hora": "14:30",
     "time_casa": {
-      "nome": "Al Taawoun FC",
-      "img": "https://static.futbolenlatv.com/img/32/20220328174034-al-taawoun-fc.webp"
+      "nome": "Royale Union SG",
+      "img": "https://static.futbolenlatv.com/img/32/20200104093655-saint-gilloise.webp"
     },
     "time_visitante": {
-      "nome": "Al Faisaly FC",
-      "img": "https://static.futbolenlatv.com/img/32/20130410042555_al-faisaly-fc.webp"
+      "nome": "Club Brugge KV",
+      "img": "https://static.futbolenlatv.com/img/32/20121222102302_club-brugge.webp"
     },
     "canais": [
-      "BandSports"
+      "DAZN (Ver ao vivo)"
     ]
   },
   {
-    "id": "eintracht_frankfurt_feminino-x-freiburg_feminino",
-    "campeonato": "Women's Bundesliga",
-    "hora": "14:30",
+    "id": "fc_halifax-x-solihull_moors",
+    "campeonato": "National League",
+    "hora": "09:00",
     "time_casa": {
-      "nome": "Eintracht Frankfurt Feminino",
-      "img": "https://static.futbolenlatv.com/img/32/20200815180042-eintracht-frankfurt-women.webp"
+      "nome": "FC Halifax",
+      "img": "https://static.futbolenlatv.com/img/32/20141105100438-halifax-town.webp"
     },
     "time_visitante": {
-      "nome": "Freiburg Feminino",
-      "img": "https://static.futbolenlatv.com/img/32/20150919121703-Friburgo.webp"
+      "nome": "Solihull Moors",
+      "img": "https://static.futbolenlatv.com/img/32/20220906184418-solihull-moors-fc.webp"
+    },
+    "canais": [
+      "DAZN (Ver ao vivo)"
+    ]
+  },
+  {
+    "id": "wealdstone-x-barrow",
+    "campeonato": "National League",
+    "hora": "11:00",
+    "time_casa": {
+      "nome": "Wealdstone",
+      "img": "https://static.futbolenlatv.com/img/32/20201007161441-wealdstone-fc.webp"
+    },
+    "time_visitante": {
+      "nome": "Barrow",
+      "img": "https://static.futbolenlatv.com/img/32/20161020033031-barrow.webp"
+    },
+    "canais": [
+      "DAZN (Ver ao vivo)"
+    ]
+  },
+  {
+    "id": "carlisle-x-aldershot",
+    "campeonato": "National League",
+    "hora": "13:00",
+    "time_casa": {
+      "nome": "Carlisle",
+      "img": "https://static.futbolenlatv.com/img/32/20130801021738-carlisle-utd.webp"
+    },
+    "time_visitante": {
+      "nome": "Aldershot",
+      "img": "https://static.futbolenlatv.com/img/32/20141114105002-aldershot.webp"
+    },
+    "canais": [
+      "DAZN (Ver ao vivo)"
+    ]
+  },
+  {
+    "id": "ferroviaria_femenino-x-palmeiras_femenino",
+    "campeonato": "Paulista Feminino",
+    "hora": "15:30",
+    "time_casa": {
+      "nome": "Ferroviária Femenino",
+      "img": "https://static.futbolenlatv.com/img/32/20151107015201-ferroviaria.webp"
+    },
+    "time_visitante": {
+      "nome": "Palmeiras Femenino",
+      "img": "https://static.futbolenlatv.com/img/32/20130207042018_palmeiras.webp"
+    },
+    "canais": [
+      "Record News",
+      "Paulistão YouTube",
+      "HBO Max",
+      "CazeTV",
+      "SporTV",
+      "Rede Globo"
+    ]
+  },
+  {
+    "id": "al_nassr-x-al_kholood",
+    "campeonato": "Saudi Super Cup",
+    "hora": "13:00",
+    "time_casa": {
+      "nome": "Al Nassr",
+      "img": "https://static.futbolenlatv.com/img/32/20240522170910-al-nassr.webp"
+    },
+    "time_visitante": {
+      "nome": "Al Kholood",
+      "img": "https://static.futbolenlatv.com/img/32/20231003181910-al-kholood-club.webp"
+    },
+    "canais": [
+      "Fox One MX YouTube",
+      "Xsports",
+      "Canal GOAT"
+    ]
+  },
+  {
+    "id": "calamocha-x-barcelona_b",
+    "campeonato": "Segunda RFEF - Group 5",
+    "hora": "12:00",
+    "time_casa": {
+      "nome": "Calamocha",
+      "img": "https://static.futbolenlatv.com/img/32/20181126055051-calamocha.webp"
+    },
+    "time_visitante": {
+      "nome": "Barcelona B",
+      "img": "https://static.futbolenlatv.com/img/32/20150808023001-barcelona-b.webp"
+    },
+    "canais": [
+      "FC Barcelona PPV YouTube"
+    ]
+  },
+  {
+    "id": "durham_feminino-x-ipswich_town_women",
+    "campeonato": "Women’s Championship",
+    "hora": "09:00",
+    "time_casa": {
+      "nome": "Durham Feminino",
+      "img": "https://static.futbolenlatv.com/img/32/20190927103451-durham.webp"
+    },
+    "time_visitante": {
+      "nome": "Ipswich Town Women",
+      "img": "https://static.futbolenlatv.com/img/32/20130824095319-ipswich-town.webp"
+    },
+    "canais": [
+      "Barclays Women's Super League 2 YouTube"
+    ]
+  },
+  {
+    "id": "sheffield_united_feminino-x-sunderland_feminino",
+    "campeonato": "Women’s Championship",
+    "hora": "11:00",
+    "time_casa": {
+      "nome": "Sheffield United Feminino",
+      "img": "https://static.futbolenlatv.com/img/32/20200830104845-sheffield-united-women.webp"
+    },
+    "time_visitante": {
+      "nome": "Sunderland Feminino",
+      "img": "https://static.futbolenlatv.com/img/32/20160108050947-sunderland.webp"
+    },
+    "canais": [
+      "Barclays Women's Super League 2 YouTube"
+    ]
+  },
+  {
+    "id": "southampton_w-x-wolves_women",
+    "campeonato": "Women’s Championship",
+    "hora": "11:00",
+    "time_casa": {
+      "nome": "Southampton W",
+      "img": "https://static.futbolenlatv.com/img/32/20160108044617-southampton.webp"
+    },
+    "time_visitante": {
+      "nome": "Wolves Women",
+      "img": "https://static.futbolenlatv.com/img/32/20130801021453-wolverhamton.webp"
+    },
+    "canais": [
+      "Barclays Women's Super League 2 YouTube"
+    ]
+  },
+  {
+    "id": "newcastle_women-x-watford_women",
+    "campeonato": "Women’s Championship",
+    "hora": "11:00",
+    "time_casa": {
+      "nome": "Newcastle Women",
+      "img": "https://static.futbolenlatv.com/img/32/20121218100604_newcastle-united.webp"
+    },
+    "time_visitante": {
+      "nome": "Watford Women",
+      "img": "https://static.futbolenlatv.com/img/32/20210725183934-watford-women.webp"
+    },
+    "canais": [
+      "Barclays Women's Super League 2 YouTube"
+    ]
+  },
+  {
+    "id": "leicester_feminino-x-burnley_women",
+    "campeonato": "Women’s Championship",
+    "hora": "12:00",
+    "time_casa": {
+      "nome": "Leicester Feminino",
+      "img": "https://static.futbolenlatv.com/img/32/20211013184254-leicester-city-academy.webp"
+    },
+    "time_visitante": {
+      "nome": "Burnley Women",
+      "img": "https://static.futbolenlatv.com/img/32/20130416055614_burnley.webp"
+    },
+    "canais": [
+      "Barclays Women's Super League 2 YouTube"
+    ]
+  },
+  {
+    "id": "man_city_feminino-x-everton_feminino",
+    "campeonato": "Women’s Super League",
+    "hora": "09:00",
+    "time_casa": {
+      "nome": "Man City Feminino",
+      "img": "https://static.futbolenlatv.com/img/32/20210112220051-manchester-city-academy.webp"
+    },
+    "time_visitante": {
+      "nome": "Everton Feminino",
+      "img": "https://static.futbolenlatv.com/img/32/20191026122144-everton.webp"
+    },
+    "canais": [
+      "Xsports",
+      "OneFootball"
+    ]
+  },
+  {
+    "id": "hamburger_sv_frauen-x-fc_bayern_feminino",
+    "campeonato": "Women's Bundesliga",
+    "hora": "12:00",
+    "time_casa": {
+      "nome": "Hamburger SV Frauen",
+      "img": "https://static.futbolenlatv.com/img/32/20121218101947_hamburgo.webp"
+    },
+    "time_visitante": {
+      "nome": "FC Bayern Feminino",
+      "img": "https://static.futbolenlatv.com/img/32/20140731073126-bayern-munich.webp"
     },
     "canais": [
       "OneFootball PPV"
