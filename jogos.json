@@ -1,15 +1,15 @@
 [
   {
-    "id": "rio_ave-x-benfica",
+    "id": "braga-x-academico_viseu",
     "campeonato": "Campeonato Português",
     "hora": "15:45",
     "time_casa": {
-      "nome": "Rio Ave",
-      "img": "https://static.futbolenlatv.com/img/32/20130218095527_rio-ave.webp"
+      "nome": "Braga",
+      "img": "https://static.futbolenlatv.com/img/32/20121220121022_sporting-braga.webp"
     },
     "time_visitante": {
-      "nome": "Benfica",
-      "img": "https://static.futbolenlatv.com/img/32/20121220121122_sporting-de-lisboa-benfica.webp"
+      "nome": "Academico Viseu",
+      "img": "https://static.futbolenlatv.com/img/32/20190929075231-academico-viseu.webp"
     },
     "canais": [
       "Disney+ Premium",
@@ -17,52 +17,16 @@
     ]
   },
   {
-    "id": "famalicao-x-fc_porto",
+    "id": "sporting_cp-x-estoril",
     "campeonato": "Campeonato Português",
     "hora": "17:45",
     "time_casa": {
-      "nome": "Famalicao",
-      "img": "https://static.futbolenlatv.com/img/32/20150102090446-famalicao.webp"
+      "nome": "Sporting CP",
+      "img": "https://static.futbolenlatv.com/img/32/20121220121058_sporting-clube-de-portugal.webp"
     },
     "time_visitante": {
-      "nome": "FC Porto",
-      "img": "https://static.futbolenlatv.com/img/32/20121220120801_oporto.webp"
-    },
-    "canais": [
-      "Disney+ Premium",
-      "ESPN 4"
-    ]
-  },
-  {
-    "id": "ath_bilbao-x-betis",
-    "campeonato": "Campeonato Espanhol",
-    "hora": "17:00",
-    "time_casa": {
-      "nome": "Ath Bilbao",
-      "img": "https://static.futbolenlatv.com/img/32/20121218093611_bilbao.webp"
-    },
-    "time_visitante": {
-      "nome": "Betis",
-      "img": "https://static.futbolenlatv.com/img/32/20130924050626-real-betis.webp"
-    },
-    "canais": [
-      "CazéTV YouTube",
-      "SportyNet YouTube",
-      "CazeTV",
-      "SportyNet"
-    ]
-  },
-  {
-    "id": "chelsea-x-aston_villa",
-    "campeonato": "Premier League",
-    "hora": "17:00",
-    "time_casa": {
-      "nome": "Chelsea",
-      "img": "https://static.futbolenlatv.com/img/32/20121218101333_chelsea.webp"
-    },
-    "time_visitante": {
-      "nome": "Aston Villa",
-      "img": "https://static.futbolenlatv.com/img/32/20240923180723-aston-villa.webp"
+      "nome": "Estoril",
+      "img": "https://static.futbolenlatv.com/img/32/20121220120505_estoril.webp"
     },
     "canais": [
       "Disney+ Premium",
@@ -70,123 +34,20 @@
     ]
   },
   {
-    "id": "macarthur_fc-x-central_coast_mariners",
-    "campeonato": "A-League",
-    "hora": "05:00",
+    "id": "inter-x-lazio",
+    "campeonato": "Super Cup",
+    "hora": "17:00",
     "time_casa": {
-      "nome": "Macarthur FC",
-      "img": "https://static.futbolenlatv.com/img/32/20201211182311-macarthur-fc.webp"
+      "nome": "Inter",
+      "img": "https://static.futbolenlatv.com/img/32/20210330172154-inter-milan.webp"
     },
     "time_visitante": {
-      "nome": "Central Coast Mariners",
-      "img": "https://static.futbolenlatv.com/img/32/20140410105101-central-coast-mariners.webp"
+      "nome": "Lazio",
+      "img": "https://static.futbolenlatv.com/img/32/20121219035121_lazio.webp"
     },
     "canais": [
-      "A-Leagues YouTube"
-    ]
-  },
-  {
-    "id": "trabzonspor-x-kocaelispor",
-    "campeonato": "Campeonato Turco",
-    "hora": "14:00",
-    "time_casa": {
-      "nome": "Trabzonspor",
-      "img": "https://static.futbolenlatv.com/img/32/20130410022225_trabzonspor.webp"
-    },
-    "time_visitante": {
-      "nome": "Kocaelispor",
-      "img": "https://static.futbolenlatv.com/img/32/20241206095313-kocaelispor.webp"
-    },
-    "canais": [
-      "Disney+ Premium",
-      "ESPN 3"
-    ]
-  },
-  {
-    "id": "celta_vigo_b-x-eldense",
-    "campeonato": "LaLiga Hypermotion",
-    "hora": "16:30",
-    "time_casa": {
-      "nome": "Celta Vigo B",
-      "img": "https://static.futbolenlatv.com/img/32/20121218091134_celta.webp"
-    },
-    "time_visitante": {
-      "nome": "Eldense",
-      "img": "https://static.futbolenlatv.com/img/32/20140609082804-eldense.webp"
-    },
-    "canais": [
-      "DAZN (Ver ao vivo)"
-    ]
-  },
-  {
-    "id": "al_riyadh_sc-x-al_hilal",
-    "campeonato": "Saudi Pro League",
-    "hora": "11:45",
-    "time_casa": {
-      "nome": "Al-Riyadh SC",
-      "img": "https://static.futbolenlatv.com/img/32/20230808115857-al-riyadh-sc.webp"
-    },
-    "time_visitante": {
-      "nome": "Al Hilal",
-      "img": "https://static.futbolenlatv.com/img/32/20230208190309-al-hilal.webp"
-    },
-    "canais": [
-      "Canal GOAT",
-      "OneFootball",
-      "BandSports"
-    ]
-  },
-  {
-    "id": "al_ittihad_jeddah_club-x-al_shabab_fc",
-    "campeonato": "Saudi Pro League",
-    "hora": "14:30",
-    "time_casa": {
-      "nome": "Al-Ittihad Jeddah Club",
-      "img": "https://static.futbolenlatv.com/img/32/20220416144007-al-ittihad-club-jeddah.webp"
-    },
-    "time_visitante": {
-      "nome": "Al Shabab FC",
-      "img": "https://static.futbolenlatv.com/img/32/20251105171518-al-shabab-fc.webp"
-    },
-    "canais": [
-      "Fox One MX YouTube",
-      "Xsports",
-      "Canal GOAT",
-      "OneFootball",
-      "SporTV",
-      "SporTV 2"
-    ]
-  },
-  {
-    "id": "bristol_city_feminino-x-nottingham_forest_women",
-    "campeonato": "Women’s Championship",
-    "hora": "14:00",
-    "time_casa": {
-      "nome": "Bristol City Feminino",
-      "img": "https://static.futbolenlatv.com/img/32/20200131114355-bristol-city.webp"
-    },
-    "time_visitante": {
-      "nome": "Nottingham Forest Women",
-      "img": "https://static.futbolenlatv.com/img/32/20130410124910_nottingham-forest.webp"
-    },
-    "canais": [
-      "Barclays Women's Super League 2 YouTube"
-    ]
-  },
-  {
-    "id": "wolfsburg_feminino-x-1_fc_union_berlin_frauen",
-    "campeonato": "Women's Bundesliga",
-    "hora": "14:00",
-    "time_casa": {
-      "nome": "Wolfsburg Feminino",
-      "img": "https://static.futbolenlatv.com/img/32/20260521144149-wolfsburg-women.webp"
-    },
-    "time_visitante": {
-      "nome": "1. FC Union Berlin Frauen",
-      "img": "https://static.futbolenlatv.com/img/32/20130126035044_union_berlin.webp"
-    },
-    "canais": [
-      "OneFootball PPV"
+      "SportyNet YouTube",
+      "SportyNet"
     ]
   }
 ]
